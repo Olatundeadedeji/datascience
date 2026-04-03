@@ -1,4 +1,4 @@
-# Understanding ML Workflow — Iris Dataset
+# Understanding ML Workflow - Iris Dataset
 
 A practitioner-focused, educational project for learning **classification** with the Iris dataset using **scikit-learn**.
 
